@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+backend/.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset files (kept locally, not uploaded to GitHub)
+data/
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Development files
+.vscode/
+.DS_Store
+Thumbs.db
