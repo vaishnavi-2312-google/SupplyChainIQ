@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "";
 
 async function fetchData(endpoint, period = null) {
   const query = period
