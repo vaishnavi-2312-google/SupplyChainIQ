@@ -3,11 +3,24 @@ from fastapi import FastAPI
 from backend.database import get_db_connection
 from datetime import datetime, timedelta
 from fastapi import Query
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="SupplyChainIQ API",
     description="Supply Chain Analytics and Intelligence Platform",
     version="1.0.0"
+)
+
+origins = [
+    "https://supply-chain-iq-ebon.vercel.app",
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 def get_date_range(cursor, period: str):
     """
